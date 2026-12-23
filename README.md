@@ -19,3 +19,12 @@ Type by weekday: Mon संघर्ष, Tue माँ-बाप, Wed जान�
 
 ## First frame = thumbnail
 Facebook shows the very first frame in the Reels grid. The first frame (t=0) must already show the main character or prop AND a big 2-4 word Hindi hook title (yellow, size 130+, y about 420-560, fully opaque, no fade-in from empty). Check it with `python3 film.py still 0`.
+
+## Choosing the day's idea (do this before writing)
+1. Run 2-4 web searches for what Hindi-speaking viewers in India care about this week: season, exams and results, upcoming festivals and special days, popular themes in Hindi motivational and emotional reels.
+2. List three ideas that fit the weekday type. Pick the one with the strongest first line, the clearest feeling and a reason to send it to someone (father, friend, student).
+3. Use a trend only as a THEME (exam stress before boards, new beginnings at New Year, kites and family in mid January). Never copy a viral video, its story, its lines, its characters or its music. A festival may be the setting; keep it about family and effort, not about religious belief.
+4. Skip news tragedies, politics, celebrities and controversies even when they trend. If no trend fits naturally, write an evergreen story: do not force it.
+5. At most 2 of the 5 hashtags may be topical, and only if they truly describe the reel.
+6. Vary the hook style, lead character (boy, girl, mother, worker, old person, animal), place and colours from the last 3 reels.
+7. Add "idea_reason" (one line: why this idea today) to the log.json entry, and tell the user in the final message.
