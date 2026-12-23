@@ -16,3 +16,6 @@ brow: negative = sad, positive = determined (keep under .5). smile -1..1. Arm an
 ## Story rules
 Original stories only: never retell a film, book, viral post or known fable's text. No real people, politics, religion, caste, medical or money-making claims, no violence, no self-harm. Do not repeat a plot, moral or main prop from log.json.
 Type by weekday: Mon संघर्ष, Tue माँ-बाप, Wed जानवरों की कहानी, Thu विद्यार्थी, Fri दोस्ती, Sat मेहनत और पैसा, Sun परिवार / नई शुरुआत.
+
+## First frame = thumbnail
+Facebook shows the very first frame in the Reels grid. The first frame (t=0) must already show the main character or prop AND a big 2-4 word Hindi hook title (yellow, size 130+, y about 420-560, fully opaque, no fade-in from empty). Check it with `python3 film.py still 0`.
