@@ -1,0 +1,12 @@
+seg/
+sc_*.mp4
+tmp_*.mp4
+*.wav
+st_*.png
+*sheet.png
+chk.png
+l.txt
+tl.json
+__pycache__/
+stories/*/tts
+stories/*/fonts

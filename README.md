@@ -1,0 +1,18 @@
+# कहानी से हौसला: daily reel maker
+Original Hindi motivational stories: 2D animation drawn in code, Kokoro (Apache-2.0) voice `hm_omega`, original synthesized music, Baloo 2 font (OFL).
+
+## Making reel NN (next number after the last in log.json)
+1. `./setup.sh NN` copies stories/02 as the starting point.
+2. Write `stories/NN/script.py`: list of (scene 1-9, Hindi narration, pause seconds). 45-60 s in total, all nine scenes present. Scene 1 = hook, 8 = moral line, 9 = question or share line.
+3. `python3 tts.py && python3 audio.py` (in stories/NN) writes tl.json and mix.wav. audio.py picks the mood by scene number; adjust to the story.
+4. Rewrite s1..s7 in `film.py` for the new story (s8 quote card: set rows to the moral's words; s9 end card: keep). Helpers in lib.py: person(), kite(), hill(), town(), backdrop() (day/dusk/gold), glow(), text(), run(), SIT; stories/01 has boy, grandfather, kites, rooftop; stories/02 has room(), topdown(), tiffin, shoe, slip, tree. Draw the props the new story needs.
+5. `python3 film.py still T1 T2 ...` draws stills: check one per narration line BEFORE rendering.
+6. `./render.sh NN` writes reels/reel-NN.mp4.
+
+## Layout rules
+1080x1920, 30 fps, 3-90 s. Subtitles at y=1415. Characters stand at y about 1275-1300. Nothing important below y=1550 or above y=200.
+brow: negative = sad, positive = determined (keep under .5). smile -1..1. Arm angles: 0 = down, 90 = forward.
+
+## Story rules
+Original stories only: never retell a film, book, viral post or known fable's text. No real people, politics, religion, caste, medical or money-making claims, no violence, no self-harm. Do not repeat a plot, moral or main prop from log.json.
+Type by weekday: Mon संघर्ष, Tue माँ-बाप, Wed जानवरों की कहानी, Thu विद्यार्थी, Fri दोस्ती, Sat मेहनत और पैसा, Sun परिवार / नई शुरुआत.
