@@ -2,7 +2,7 @@
 Original Hindi motivational stories: 2D animation drawn in code, Kokoro (Apache-2.0) voice `hm_omega`, original synthesized music, Baloo 2 font (OFL).
 
 ## Making reel NN (next number after the last in log.json)
-1. `./setup.sh NN` copies stories/02 as the starting point.
+1. `./setup.sh NN` copies stories/02 as the starting point. stories/03 is the best example of the current short format (39 s, title on frame 0, school ground, runners, girls with braids).
 2. Write `stories/NN/script.py`: list of (scene 1-9, Hindi narration, pause seconds). 30-45 s in total, all nine scenes present (keep each short). Scene 1 = hook, 8 = moral line, 9 = question or share line.
 3. `python3 tts.py && python3 audio.py` (in stories/NN) writes tl.json and mix.wav. audio.py picks the mood by scene number; adjust to the story.
 4. Rewrite s1..s7 in `film.py` for the new story (s8 quote card: set rows to the moral's words; s9 end card: keep). Helpers in lib.py: person(), kite(), hill(), town(), backdrop() (day/dusk/gold), glow(), text(), run(), SIT; stories/01 has boy, grandfather, kites, rooftop; stories/02 has room(), topdown(), tiffin, shoe, slip, tree. Draw the props the new story needs.
