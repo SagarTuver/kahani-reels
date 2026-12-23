@@ -3,7 +3,7 @@ Original Hindi motivational stories: 2D animation drawn in code, Kokoro (Apache-
 
 ## Making reel NN (next number after the last in log.json)
 1. `./setup.sh NN` copies stories/02 as the starting point.
-2. Write `stories/NN/script.py`: list of (scene 1-9, Hindi narration, pause seconds). 45-60 s in total, all nine scenes present. Scene 1 = hook, 8 = moral line, 9 = question or share line.
+2. Write `stories/NN/script.py`: list of (scene 1-9, Hindi narration, pause seconds). 30-45 s in total, all nine scenes present (keep each short). Scene 1 = hook, 8 = moral line, 9 = question or share line.
 3. `python3 tts.py && python3 audio.py` (in stories/NN) writes tl.json and mix.wav. audio.py picks the mood by scene number; adjust to the story.
 4. Rewrite s1..s7 in `film.py` for the new story (s8 quote card: set rows to the moral's words; s9 end card: keep). Helpers in lib.py: person(), kite(), hill(), town(), backdrop() (day/dusk/gold), glow(), text(), run(), SIT; stories/01 has boy, grandfather, kites, rooftop; stories/02 has room(), topdown(), tiffin, shoe, slip, tree. Draw the props the new story needs.
 5. `python3 film.py still T1 T2 ...` draws stills: check one per narration line BEFORE rendering.
@@ -28,3 +28,12 @@ Facebook shows the very first frame in the Reels grid. The first frame (t=0) mus
 5. At most 2 of the 5 hashtags may be topical, and only if they truly describe the reel.
 6. Vary the hook style, lead character (boy, girl, mother, worker, old person, animal), place and colours from the last 3 reels.
 7. Add "idea_reason" (one line: why this idea today) to the log.json entry, and tell the user in the final message.
+
+## Made to be watched to the end and shared (main goal: views)
+- Length 30-45 seconds. Cut every line that does not move the story.
+- Line 1 (first 2 seconds) opens a question the viewer must see answered: a contradiction, a secret, or a loss. Not a greeting, not "एक बार की बात है". Write 5 first lines, use the strongest. The story must truly answer it: no false promise.
+- Something changes on screen every 2-3 seconds (new shot, movement, reveal).
+- A turn at about 60-70% of the length that changes how the start is understood.
+- One clear feeling per reel. The moral is under 12 words, so people want to repeat it.
+- End card at most 3 seconds, and name who to send it to when that is natural ("अपने दोस्त को भेजिए"). No "like करो वरना" pressure, no fake claims.
+- Learn: from the 5th reel on, compare views, watch time and shares in Windsor.ai data. Make more of the best two types (they may replace a weekday's type) and note the lesson in log.json as "lesson".
