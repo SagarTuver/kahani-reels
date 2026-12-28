@@ -1,8 +1,24 @@
 # कहानी से हौसला: daily reel maker
+
+## NOW: talking-objects test, 2 reels a day (user approved 2026-12-28). This section wins over anything below that differs.
+Why: the first 7 reels (39-52 s, one narrator, slow stories) got 85-248 plays and viewers left after 2.8-6.0 s, with 0 shares and 0 comments. What went viral in 2026 was odd sights, comedy and talking things, not slow moral tales.
+- Slots, India time: morning 9:00 and evening 19:30, one reel each, at most two a day. log.json gets "slot": "morning" or "evening". A slot already in log.json for today is done. Never post an old slot late to catch up.
+- Length 15-20 s in total. 3 to 6 scenes. No nine-scene rule, no weekday types, no logo end card.
+- Lead characters are talking objects or animals of our own design (old slipper and new boot, tawa and roti, pencil and eraser, candle and bulb, school bag and tiffin). Funny, with one honest feeling. Not a copy or look-alike of a known character, channel or viral series. New characters, setting and colours in every reel; the two reels of a day must differ clearly.
+- Second 0: the quarrel, danger or absurd sight is already happening, and the first line starts at once. Title of 2-4 words on frame 0. No setting the scene.
+- Dialogue only, 2 or 3 voices (CAST in script.py), 5 to 8 short lines, under 9 words each. A new shot or visible action every 1.5-2.5 s. Big faces that fill the frame.
+- A twist in the last 3-4 s that is funny or touching. The last line leads back to the first when possible, so the reel loops. A moral only if a character can say it in under 8 words; do not preach.
+- Comedy never at the cost of looks, body, gender, caste, religion, region or poverty.
+- Tools: setup.sh copies stories/talk (CAST voices with pitch and speed, music MOOD and TURN, SFX, lip(t, who) for mouths, face() in lib.py for objects, any number of scenes). render.sh handles any number of scenes. The script.py and scenes in stories/talk are only a sound test: replace all of them.
+- Description: one hook line, one question people want to answer, 3 to 5 hashtags with #कहानीसेहौसला and #HindiKahani.
+- log.json also gets "format": "talk", "seconds" and "characters".
+- Test dates: evening of 2026-12-28 to 2027-01-03. Goal: average watch time above 6 s and above 40 % of the length. From 2027-01-04 on: compare talk with the old format in the first run of that day, tell the user the plain numbers, keep what works better, and write the decision here.
+- Numbers from Windsor.ai can be up to a day old. Compare reels at a similar age.
+
 Original Hindi motivational stories: 2D animation drawn in code, Kokoro (Apache-2.0) voice `hm_omega`, original synthesized music, Baloo 2 font (OFL).
 
 ## Making reel NN (next number after the last in log.json)
-1. `./setup.sh NN` copies stories/02 as the starting point. stories/03 is the best example of the current short format (39 s, title on frame 0, school ground, runners, girls with braids).
+1. `./setup.sh NN` copies stories/talk as the starting point (for the old format copy stories/06 by hand). stories/03 is the best example of the current short format (39 s, title on frame 0, school ground, runners, girls with braids).
 2. Write `stories/NN/script.py`: list of (scene 1-9, Hindi narration, pause seconds). 30-45 s in total, all nine scenes present (keep each short). Scene 1 = hook, 8 = moral line, 9 = question or share line.
 3. `python3 tts.py && python3 audio.py` (in stories/NN) writes tl.json and mix.wav. audio.py picks the mood by scene number; adjust to the story.
 4. Rewrite s1..s7 in `film.py` for the new story (s8 quote card: set rows to the moral's words; s9 end card: keep). Helpers in lib.py: person(), kite(), hill(), town(), backdrop() (day/dusk/gold), glow(), text(), run(), SIT; stories/01 has boy, grandfather, kites, rooftop; stories/02 has room(), topdown(), tiffin, shoe, slip, tree. Draw the props the new story needs.
