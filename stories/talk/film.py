@@ -15,7 +15,7 @@ def paint(c,s,x=0,y=0,z=1,cx=540,cy=900):
 def zoom(c,z,cx,cy):c.translate(cx,cy);c.scale(z,z);c.translate(-cx,-cy)
 def subs(c,t,y=1415):
     for g in G:
-        if g["t"]-.08<=t<g["t"]+g["d"]+.22:
+        if max(ST[g["sc"]],g["t"]-.08)<=t<min(EN[g["sc"]],g["t"]+g["d"]+.22):
             w=[x.strip("।,") for x in g["text"].split()];L=[len(x)+1.5 for x in w];q=(t-g["t"])/g["d"]*sum(L);a=0;act=-1
             for i,l in enumerate(L):
                 if a<=q<a+l:act=i
