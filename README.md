@@ -1,18 +1,26 @@
 # कहानी से हौसला: daily reel maker
 
-## NOW, FIRST: six reels for Friday 2027-01-01 and Saturday 2027-01-02 (user asked 2026-12-30). On these two days this section wins over everything below and over the "two per day" limit.
-- User's words: 6 reels before 2 pm on Friday and Saturday, trending, with proper motivational thoughts. Read as 3 a day, all posted before 14:00 India time. If the user writes otherwise, change it here.
-- Slots, India time, each day: "morning" 9:00 (the daily task), "midday" 11:15 and "noon" 13:15 (one-time tasks). On 2026-12-30 the four one-time tasks were not yet set up: they wait for the user's yes. Until they exist, morning and evening run as usual. Exactly three reels on each of these days, one per slot; the evening run finds three reels and stops. A slot that cannot be posted before 14:00 is skipped, never posted late.
-- Format stays talk, 15-20 s, two or three voices. New for these six: the last spoken line (or the one before the loop line) is a motivational thought of under 9 words, said by a character, true to the story. The same thought is in the description.
+## NOW, FIRST: twelve reels, six on Friday 2027-01-01 and six on Saturday 2027-01-02 (user confirmed 2026-12-30). On these two days this section wins over everything below and over the "two per day" limit.
+- User's words: 6 reels a day, so 12, before 2 pm on Friday and Saturday, trending, with proper motivational thoughts.
+- Slots, India time, each day: "0730", "morning" (9:00, the daily task), "1030", "1130", "1230", "1330" (the extra task, which starts at 6:55, 9:55, 10:55, 11:55 and 12:55). One reel per slot, six a day at most. The evening run finds its day full and posts nothing on these two days. A reel that is not ready before 14:00 is not posted.
+- Reel number: the next free number in the newest main. Pull again just before committing.
+- Format stays talk, 15-20 s, two or three voices. New for these twelve: the last spoken line (or the one before the loop line) is a motivational thought of under 9 words, said by a character, true to the story. The same thought is in the description.
 - What our numbers say: a question to be answered plus a hidden act of love held people longest (02, 05: 5.7-6.0 s). Shouting panic without a question held them least (11: 1.7 s). So: an odd sight and a question in line 1, the answer near the end.
-- Theme per slot (check this week's trends first; a better trending pattern may replace the story, but keep the six clearly different in props, colours and voices):
-  1. Fri morning: a new 2027 diary is afraid of being left empty after five days, like the old ones. Thought: रोज़ एक पन्ना काफ़ी है।
-  2. Fri midday: the fast second hand teases the slow hour hand of a clock. Thought: धीरे चलो, पर रुको मत।
-  3. Fri noon: a seed in a dark flower pot thinks it was buried. Thought: दबे नहीं हो, बोए गए हो।
-  4. Sat morning: a one-rupee coin feels useless in a clay money box. No earning claims. Thought: छोटी शुरुआत भी शुरुआत है।
-  5. Sat midday: a pencil is ashamed of its mistakes, the eraser gets smaller each time. Thought: गलती मिटती है, सीख रहती है।
-  6. Sat noon: a patched old kite is afraid of the wind before Uttarayan. Differ clearly from story 01. Thought: हवा सामने हो, तभी पतंग उड़ती है।
-- After Saturday go back to 9:00 and 19:30, and compare these six with the others on 2027-01-04.
+- Quality before number: a weak or broken reel is not posted, the slot stays empty and the user is told. The twelve must differ clearly in props, colours, setting, voices, title and caption, because Facebook lowers the reach of repetitive content.
+- Theme per slot (check this week's trends first; a better trending pattern may replace the story if it repeats none of the others):
+  - Fri 0730: a sleepy rooster and an alarm clock argue who wakes the village on the first morning. Thought: सूरज नहीं, इरादा जगाता है।
+  - Fri morning: a new 2027 diary is afraid of being left empty after five days, like the old ones. Thought: रोज़ एक पन्ना काफ़ी है।
+  - Fri 1030: the fast second hand teases the slow hour hand of a clock. Thought: धीरे चलो, पर रुको मत।
+  - Fri 1130: a seed in a dark flower pot thinks it was buried. Thought: दबे नहीं हो, बोए गए हो।
+  - Fri 1230: the lowest step of a ladder is jealous of the top step. Thought: ऊपर का रास्ता नीचे से शुरू होता है।
+  - Fri 1330: an umbrella forgotten in a cupboard asks why nobody needs it. Thought: हर चीज़ का अपना वक़्त आता है।
+  - Sat 0730: a snail and a parcel van set out for the same house. Thought: देर से सही, पहुँचो ज़रूर।
+  - Sat morning: a one-rupee coin feels useless in a clay money box. No earning claims. Thought: छोटी शुरुआत भी शुरुआत है।
+  - Sat 1030: a pencil is ashamed of its mistakes, the eraser gets smaller each time. Thought: गलती मिटती है, सीख रहती है।
+  - Sat 1130: a patched kite is afraid of the wind before Uttarayan. Differ clearly from story 01. Thought: हवा सामने हो, तभी पतंग उड़ती है।
+  - Sat 1230: a small key and a big hammer in front of a lock. Thought: ज़ोर नहीं, सही कोशिश चाहिए।
+  - Sat 1330: a candle worries that lighting other candles makes it smaller. Thought: रोशनी बाँटने से घटती नहीं।
+- After Saturday go back to 9:00 and 19:30, and compare these twelve with the others on 2027-01-04.
 
 ## NOW: talking-objects test, 2 reels a day (user approved 2026-12-28). This section wins over anything below that differs.
 Why: the first 7 reels (39-52 s, one narrator, slow stories) got 85-248 plays and viewers left after 2.8-6.0 s, with 0 shares and 0 comments. What went viral in 2026 was odd sights, comedy and talking things, not slow moral tales.
