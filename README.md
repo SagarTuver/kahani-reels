@@ -2,7 +2,7 @@
 
 ## NOW, FIRST: six reels for Friday 2027-01-01 and Saturday 2027-01-02 (user asked 2026-12-30). On these two days this section wins over everything below and over the "two per day" limit.
 - User's words: 6 reels before 2 pm on Friday and Saturday, trending, with proper motivational thoughts. Read as 3 a day, all posted before 14:00 India time. If the user writes otherwise, change it here.
-- Slots, India time, each day: "morning" 9:00 (the daily task), "midday" 11:15 and "noon" 13:15 (one-time tasks). Exactly three reels on each of these days, one per slot; the evening run finds three reels and stops. A slot that cannot be posted before 14:00 is skipped, never posted late.
+- Slots, India time, each day: "morning" 9:00 (the daily task), "midday" 11:15 and "noon" 13:15 (one-time tasks). On 2026-12-30 the four one-time tasks were not yet set up: they wait for the user's yes. Until they exist, morning and evening run as usual. Exactly three reels on each of these days, one per slot; the evening run finds three reels and stops. A slot that cannot be posted before 14:00 is skipped, never posted late.
 - Format stays talk, 15-20 s, two or three voices. New for these six: the last spoken line (or the one before the loop line) is a motivational thought of under 9 words, said by a character, true to the story. The same thought is in the description.
 - What our numbers say: a question to be answered plus a hidden act of love held people longest (02, 05: 5.7-6.0 s). Shouting panic without a question held them least (11: 1.7 s). So: an odd sight and a question in line 1, the answer near the end.
 - Theme per slot (check this week's trends first; a better trending pattern may replace the story, but keep the six clearly different in props, colours and voices):
