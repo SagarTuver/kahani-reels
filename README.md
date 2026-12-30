@@ -1,5 +1,19 @@
 # कहानी से हौसला: daily reel maker
 
+## NOW, FIRST: six reels for Friday 2027-01-01 and Saturday 2027-01-02 (user asked 2026-12-30). On these two days this section wins over everything below and over the "two per day" limit.
+- User's words: 6 reels before 2 pm on Friday and Saturday, trending, with proper motivational thoughts. Read as 3 a day, all posted before 14:00 India time. If the user writes otherwise, change it here.
+- Slots, India time, each day: "morning" 9:00 (the daily task), "midday" 11:15 and "noon" 13:15 (one-time tasks). Exactly three reels on each of these days, one per slot; the evening run finds three reels and stops. A slot that cannot be posted before 14:00 is skipped, never posted late.
+- Format stays talk, 15-20 s, two or three voices. New for these six: the last spoken line (or the one before the loop line) is a motivational thought of under 9 words, said by a character, true to the story. The same thought is in the description.
+- What our numbers say: a question to be answered plus a hidden act of love held people longest (02, 05: 5.7-6.0 s). Shouting panic without a question held them least (11: 1.7 s). So: an odd sight and a question in line 1, the answer near the end.
+- Theme per slot (check this week's trends first; a better trending pattern may replace the story, but keep the six clearly different in props, colours and voices):
+  1. Fri morning: a new 2027 diary is afraid of being left empty after five days, like the old ones. Thought: रोज़ एक पन्ना काफ़ी है।
+  2. Fri midday: the fast second hand teases the slow hour hand of a clock. Thought: धीरे चलो, पर रुको मत।
+  3. Fri noon: a seed in a dark flower pot thinks it was buried. Thought: दबे नहीं हो, बोए गए हो।
+  4. Sat morning: a one-rupee coin feels useless in a clay money box. No earning claims. Thought: छोटी शुरुआत भी शुरुआत है।
+  5. Sat midday: a pencil is ashamed of its mistakes, the eraser gets smaller each time. Thought: गलती मिटती है, सीख रहती है।
+  6. Sat noon: a patched old kite is afraid of the wind before Uttarayan. Differ clearly from story 01. Thought: हवा सामने हो, तभी पतंग उड़ती है।
+- After Saturday go back to 9:00 and 19:30, and compare these six with the others on 2027-01-04.
+
 ## NOW: talking-objects test, 2 reels a day (user approved 2026-12-28). This section wins over anything below that differs.
 Why: the first 7 reels (39-52 s, one narrator, slow stories) got 85-248 plays and viewers left after 2.8-6.0 s, with 0 shares and 0 comments. What went viral in 2026 was odd sights, comedy and talking things, not slow moral tales.
 - Slots, India time: morning 9:00 and evening 19:30, one reel each, at most two a day. log.json gets "slot": "morning" or "evening". A slot already in log.json for today is done. Never post an old slot late to catch up.
