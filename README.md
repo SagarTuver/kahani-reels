@@ -1,5 +1,31 @@
 # कहानी से हौसला: daily reel maker
 
+## FINDINGS AND WEEK PLAN, written 2026-12-31 (user asked: find what is missing for viral and monetization, apply it from today, plan the week). Read together with the sections below; where they differ, this one wins.
+**User's choice, confirmed 2026-12-31: six reels a day on Fri 2027-01-01 and Sat 2027-01-02, two a day on all other days.** Keep it.
+
+What the Page numbers say (23-31 Dec, 12 reels with a day or less to a week of data):
+- Every reel gets about 200-250 plays at most and then stops; nobody shares or comments. Average watch 2.1-6.0 s. Best: 05 (6.0), 02 (5.7), 12 (5.6): all three are "a question + a hidden act of love". Worst: 11 (2.1, shouting panic), 10 (2.6), 07 (2.8).
+- Impressions of the whole Page stay near 250 a day on days with one reel and with two. More reels have not yet brought more views, so quality and difference come before number.
+- 10 followers. Stars need 500 for 30 days. Content Monetization is invite only.
+- Meta added a rule on 2026-12-17 (reported by two independent policy sites, Meta's own page could not be opened): repetitive content made to a template, formula or automated process at high volume can lose the right to monetize. AI tools are allowed when the content shows the creator's own vision.
+
+Rules from tonight on:
+1. Target: 5 seconds held by the average viewer, because Meta reportedly does not count views under 5 s. Line 1 = a question or odd sight about someone's behaviour ("क्यों?", "कौन?"). A second, new surprise on screen at 3-4 s. The answer not before 60 % of the length.
+2. The answer is a hidden act of care by a person or object. No shouting panic, no lists of complaints without a mystery.
+3. Give a reason to send it: the description names one real person to send it to ("ये उस दोस्त को भेजिए जो...") plus one easy question. Never beg for likes, never promise what the reel does not show.
+4. No template. Compared with the last three reels change at least four of: place, time of day, colour world, title position and colour, camera (close-up / wide / from above), number of scenes, music MOOD, ending. Do not end every reel with the first line again: at most every second one loops. Do not open every description with the same words ("सच बताइए" at most once a day).
+5. On the six-reel days a slot stays empty rather than hold a look-alike.
+6. create_reel takes is_ai_generated: true. Send it, then the reminder about the AI label is not needed.
+7. log.json: add "hook" (question / odd sight / quarrel) and "ending" (loop / reveal / joke), so they can be compared.
+
+Themes (new story each; a better trend of the day may replace one, but keep question + hidden care):
+- Thu 31 Dec evening: a steel plate asks why mother lays one plate too many on the last night of the year. The door opens: the son who works far away. Not the kitchen scenes of 10 or 12.
+- Fri 1 and Sat 2 Jan: the twelve themes in the next section.
+- Sun 3 Jan morning: an old sweater is being unravelled and thinks nobody loves it. Grandmother knits a small one from its wool. Evening: a TV remote hides itself. Grandfather hid it so that the family talks at dinner.
+- Mon 4 Jan morning: a school bag asks why it carries two tiffins. One is for a friend who brings none. Then compare all reels, tell the user plain numbers, and decide here how many reels a day go on. Evening: broken spectacles vanish; the grandson took them to be repaired.
+- Tue 5 Jan morning: an old bicycle asks why father still rides it when a scooter stands at home. The daughter learns on the scooter. Evening: a helmet asks why nobody lifts it for days. A bird has built a nest in it, and the owner goes by bus.
+- Wed 6 Jan morning: two shoes with different laces ask why. Two brothers share what they have. Evening: repeat the PATTERN (not the story) of the week's best held reel.
+
 ## NOW, FIRST: twelve reels, six on Friday 2027-01-01 and six on Saturday 2027-01-02 (user confirmed 2026-12-30). On these two days this section wins over everything below and over the "two per day" limit.
 - User's words: 6 reels a day, so 12, before 2 pm on Friday and Saturday, trending, with proper motivational thoughts.
 - Slots, India time, each day: "0730", "morning" (9:00, the daily task), "1030", "1130", "1230", "1330" (the extra task, which starts at 6:55, 9:55, 10:55, 11:55 and 12:55). One reel per slot, six a day at most. The evening run finds its day full and posts nothing on these two days. A reel that is not ready before 14:00 is not posted.
