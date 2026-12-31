@@ -44,6 +44,7 @@ SERIES A, "ठंडी रात का इनाम" (old Indian folk tale of 
  3. Sat 2 Jan 9:00. The fire is on the ground, the pot far up on a pole. "इतनी दूर से खिचड़ी पकेगी?" "अगर दूर के दीये से गर्मी मिल सकती है..." The king understands and gives रामू double. Thought: इंसाफ़ देर से सही, पर सही हो।
 
 SERIES B, "वो चिट्ठी" (history: Srinivasa Ramanujan's letter of January 1913, told by the talking letter). Four parts, Sun 3 to Wed 6 Jan, 19:30. Check every fact again before writing; start with https://mathshistory.st-andrews.ac.uk/Biographies/Ramanujan/ .
+ Facts from that page: clerk at Madras Port Trust from 1 March 1912; Hill had answered kindly, Hobson and Baker did not answer; letter January 1913; Hardy's reply 8 February 1913; sailed 17 March 1914; Royal Society election confirmed 2 May 1918. The page does not tell the taxi 1729 story, so find it in two good sources or leave it out. He did not travel at first for religious reasons: only say that he did not go at first, no comment on religion.
  1. A clerk in Madras sends pages of mathematics to England. Earlier letters to professors brought no real help. This one goes to one more man. CUT: will he open it or throw it away?
  2. G. H. Hardy reads it and first doubts it. That evening he looks again with his friend Littlewood. CUT: a fraud or a genius?
  3. The answer: genius. He is invited to Cambridge, but does not go at first. CUT: will he go?
