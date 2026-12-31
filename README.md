@@ -19,12 +19,37 @@ Rules from tonight on:
 7. log.json: add "hook" (question / odd sight / quarrel) and "ending" (loop / reveal / joke), so they can be compared.
 
 Themes (new story each; a better trend of the day may replace one, but keep question + hidden care):
-- Thu 31 Dec evening: a steel plate asks why mother lays one plate too many on the last night of the year. The door opens: the son who works far away. Not the kitchen scenes of 10 or 12.
+- Thu 31 Dec evening: SERIES A, part 1 (see "Series in parts").
 - Fri 1 and Sat 2 Jan: the twelve themes in the next section.
-- Sun 3 Jan morning: an old sweater is being unravelled and thinks nobody loves it. Grandmother knits a small one from its wool. Evening: a TV remote hides itself. Grandfather hid it so that the family talks at dinner.
-- Mon 4 Jan morning: a school bag asks why it carries two tiffins. One is for a friend who brings none. Then compare all reels, tell the user plain numbers, and decide here how many reels a day go on. Evening: broken spectacles vanish; the grandson took them to be repaired.
-- Tue 5 Jan morning: an old bicycle asks why father still rides it when a scooter stands at home. The daughter learns on the scooter. Evening: a helmet asks why nobody lifts it for days. A bird has built a nest in it, and the owner goes by bus.
-- Wed 6 Jan morning: two shoes with different laces ask why. Two brothers share what they have. Evening: repeat the PATTERN (not the story) of the week's best held reel.
+- Sun 3 Jan morning: an old sweater is being unravelled and thinks nobody loves it. Grandmother knits a small one from its wool. Evening: SERIES B, part 1.
+- Mon 4 Jan morning: a school bag asks why it carries two tiffins. One is for a friend who brings none. Then compare all reels, tell the user plain numbers, and decide here how many reels a day go on. Evening: SERIES B, part 2.
+- Tue 5 Jan morning: an old bicycle asks why father still rides it when a scooter stands at home. The daughter learns on the scooter. Evening: SERIES B, part 3.
+- Wed 6 Jan morning: two shoes with different laces ask why. Two brothers share what they have. Evening: SERIES B, part 4, the end.
+
+### Series in parts (user asked 2026-12-31: historical data and old stories, told part by part, each part ending in suspense)
+This section wins over "original stories only", "no real people", "no repeated characters or plot" and the 15-20 s length, but ONLY for series parts. Everything else stays (no politics, religion, caste, violence, earning or medical claims).
+- Old tales: public-domain folk tales only, in our own words, dialogue and drawings. Never the text, look or music of a book, comic, show or film.
+- History: real, checked facts from at least two good sources; put the links in log.json ("sources"). Only people who died long ago, shown with respect. Never invent a quote: a talking object (letter, lamp, ship) tells the story, and what a real person says is only what the sources state.
+- 18-25 s per part. On frame 0 the hook title and a small badge "भाग 1/3". Parts 2 and later open with a recap of at most 2 seconds, so a new viewer understands.
+- Every part answers its own first question and then opens a new one in the last 2-3 seconds. Cut at the most curious moment. The next part really gives the answer, in its first 6 seconds. No false suspense.
+- Last line on screen: when the next part comes ("अगला भाग कल सुबह 9 बजे"). In the last part instead the thought of the story.
+- Same characters, colours and title style inside one series, but new scenes and camera in every part. The two series must look clearly different from each other and from the talk reels.
+- Description: "भाग 1/3" first, the open question, "आपको क्या लगता है? कमेंट में लिखिए", when the next part comes, 3 to 5 hashtags. In part 2 and later say where part 1 is: "भाग 1 हमारे Page पर है".
+- log.json: "format": "series", "series": "A" or "B", "part": "1/3", "hook", "ending".
+- If a part was not posted, the next free slot in the series' own slots takes it. Never post part N+1 before part N.
+
+SERIES A, "ठंडी रात का इनाम" (old Indian folk tale of the far lamp and the khichdi; no names: just राजा, a poor man रामू, चतुर मंत्री). Three parts:
+ 1. Thu 31 Dec 19:30. The king promises a reward to whoever stands outside all night in the winter cold. रामू does it. In the morning the king asks: how did you last? रामू: "मैं एक चीज़ देखता रहा..." The king's face changes. CUT: what did he see?
+ 2. Fri 1 Jan 9:00. It was one small lamp far away in the palace window. The king: then the lamp warmed you, no reward! The minister does not come to court next day: "खिचड़ी पक रही है". The king goes to look and stops, astonished. CUT: why does the pot hang so high?
+ 3. Sat 2 Jan 9:00. The fire is on the ground, the pot far up on a pole. "इतनी दूर से खिचड़ी पकेगी?" "अगर दूर के दीये से गर्मी मिल सकती है..." The king understands and gives रामू double. Thought: इंसाफ़ देर से सही, पर सही हो।
+
+SERIES B, "वो चिट्ठी" (history: Srinivasa Ramanujan's letter of January 1913, told by the talking letter). Four parts, Sun 3 to Wed 6 Jan, 19:30. Check every fact again before writing; start with https://mathshistory.st-andrews.ac.uk/Biographies/Ramanujan/ .
+ 1. A clerk in Madras sends pages of mathematics to England. Earlier letters to professors brought no real help. This one goes to one more man. CUT: will he open it or throw it away?
+ 2. G. H. Hardy reads it and first doubts it. That evening he looks again with his friend Littlewood. CUT: a fraud or a genius?
+ 3. The answer: genius. He is invited to Cambridge, but does not go at first. CUT: will he go?
+ 4. He sails in March 1914, and in 1918 becomes a Fellow of the Royal Society. The taxi number 1729 as the last surprise. Thought: एक चिट्ठी, एक कोशिश और।
+
+On 7 January compare: plays and average watch of part 1 with the last part, and series with single stories; tell the user plainly and keep what works better.
 
 ## NOW, FIRST: twelve reels, six on Friday 2027-01-01 and six on Saturday 2027-01-02 (user confirmed 2026-12-30). On these two days this section wins over everything below and over the "two per day" limit.
 - User's words: 6 reels a day, so 12, before 2 pm on Friday and Saturday, trending, with proper motivational thoughts.
@@ -35,13 +60,13 @@ Themes (new story each; a better trend of the day may replace one, but keep ques
 - Quality before number: a weak or broken reel is not posted, the slot stays empty and the user is told. The twelve must differ clearly in props, colours, setting, voices, title and caption, because Facebook lowers the reach of repetitive content.
 - Theme per slot (check this week's trends first; a better trending pattern may replace the story if it repeats none of the others):
   - Fri 0730: a sleepy rooster and an alarm clock argue who wakes the village on the first morning. Thought: सूरज नहीं, इरादा जगाता है।
-  - Fri morning: a new 2027 diary is afraid of being left empty after five days, like the old ones. Thought: रोज़ एक पन्ना काफ़ी है।
+  - Fri morning: SERIES A, part 2 (wins over the diary, which is kept for later): a new 2027 diary is afraid of being left empty after five days, like the old ones. Thought: रोज़ एक पन्ना काफ़ी है।
   - Fri 1030: the fast second hand teases the slow hour hand of a clock. Thought: धीरे चलो, पर रुको मत।
   - Fri 1130: a seed in a dark flower pot thinks it was buried. Thought: दबे नहीं हो, बोए गए हो।
   - Fri 1230: the lowest step of a ladder is jealous of the top step. Thought: ऊपर का रास्ता नीचे से शुरू होता है।
   - Fri 1330: an umbrella forgotten in a cupboard asks why nobody needs it. Thought: हर चीज़ का अपना वक़्त आता है।
   - Sat 0730: a snail and a parcel van set out for the same house. Thought: देर से सही, पहुँचो ज़रूर।
-  - Sat morning: a one-rupee coin feels useless in a clay money box. No earning claims. Thought: छोटी शुरुआत भी शुरुआत है।
+  - Sat morning: SERIES A, part 3, the end (wins over the coin, which is kept for later): a one-rupee coin feels useless in a clay money box. No earning claims. Thought: छोटी शुरुआत भी शुरुआत है।
   - Sat 1030: a pencil is ashamed of its mistakes, the eraser gets smaller each time. Thought: गलती मिटती है, सीख रहती है।
   - Sat 1130: a patched kite is afraid of the wind before Uttarayan. Differ clearly from story 01. Thought: हवा सामने हो, तभी पतंग उड़ती है।
   - Sat 1230: a small key and a big hammer in front of a lock. Thought: ज़ोर नहीं, सही कोशिश चाहिए।
